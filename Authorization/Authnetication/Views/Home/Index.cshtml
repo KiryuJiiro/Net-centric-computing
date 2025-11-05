@@ -1,0 +1,106 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-4">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Welcome to Authorization Demo</h1>
+        <p class="lead">Test Role-Based, Policy-Based, and Claims-Based Authorization</p>
+    </div>
+
+    <div class="row">
+        <!-- Role-Based Authorization -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5>Role-Based Authorization</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <a href="@Url.Action("AdminOnly", "Home")" class="btn btn-sm btn-outline-primary btn-block">Admin Only</a>
+                            <small class="text-muted">Requires: Admin role</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("AdminOrManager", "Home")" class="btn btn-sm btn-outline-primary btn-block">Admin or Manager</a>
+                            <small class="text-muted">Requires: Admin OR Manager role</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("UserOnly", "Home")" class="btn btn-sm btn-outline-primary btn-block">User Only</a>
+                            <small class="text-muted">Requires: User role</small>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Policy-Based Authorization -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5>Policy-Based Authorization</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <a href="@Url.Action("AdminPolicy", "Home")" class="btn btn-sm btn-outline-success btn-block">Admin Policy</a>
+                            <small class="text-muted">Policy: AdminOnly</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("ManagerArea", "Home")" class="btn btn-sm btn-outline-success btn-block">Manager Area</a>
+                            <small class="text-muted">Policy: AdminOrManager</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("EditPage", "Home")" class="btn btn-sm btn-outline-success btn-block">Edit Page</a>
+                            <small class="text-muted">Policy: CanEdit</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("DeletePage", "Home")" class="btn btn-sm btn-outline-success btn-block">Delete Page</a>
+                            <small class="text-muted">Policy: CanDelete</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("PremiumContent", "Home")" class="btn btn-sm btn-outline-success btn-block">Premium Content</a>
+                            <small class="text-muted">Policy: AdvancedUser</small>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Claims-Based Authorization -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h5>Claims-Based Authorization</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <a href="@Url.Action("ClaimsInfo", "Home")" class="btn btn-sm btn-outline-info btn-block">View My Claims</a>
+                            <small class="text-muted">Shows all your claims</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("CheckClaim", "Home")" class="btn btn-sm btn-outline-info btn-block">Check Edit Claim</a>
+                            <small class="text-muted">Checks for Edit permission</small>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="@Url.Action("AuthDemo", "Home")" class="btn btn-sm btn-outline-info btn-block">Auth Demo</a>
+                            <small class="text-muted">General auth info</small>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert alert-warning mt-4">
+        <h5>Note:</h5>
+        <p><strong>To test these features:</strong></p>
+        <ol>
+            <li>Register/Login to the application</li>
+            <li>Use database tools or code to assign roles and claims to your user</li>
+            <li>Click on the links above to test different authorization scenarios</li>
+            <li>You'll get an "Access Denied" error if you don't have the required role/claim</li>
+        </ol>
+    </div>
+</div>

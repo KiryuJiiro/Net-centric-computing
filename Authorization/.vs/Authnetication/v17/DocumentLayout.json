@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\Authnetication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\views\\home\\authdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\views\\home\\authdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\views\\home\\claimsdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\views\\home\\claimsdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\authnetication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\authnetication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|c:\\aditya\\authnetication\\authnetication\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{47D3C971-463C-4401-9554-18E807BA5174}|Authnetication\\Authnetication.csproj|solutionrelative:authnetication\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthDemo.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Home\\AuthDemo.cshtml",
+              "RelativeDocumentMoniker": "Authnetication\\Views\\Home\\AuthDemo.cshtml",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Home\\AuthDemo.cshtml",
+              "RelativeToolTip": "Authnetication\\Views\\Home\\AuthDemo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T01:41:23.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Startup.cs",
+              "RelativeDocumentMoniker": "Authnetication\\Startup.cs",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Startup.cs",
+              "RelativeToolTip": "Authnetication\\Startup.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvy8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T05:44:38.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Authnetication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Authnetication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwGkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T01:51:35.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClaimsDemo.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Home\\ClaimsDemo.cshtml",
+              "RelativeDocumentMoniker": "Authnetication\\Views\\Home\\ClaimsDemo.cshtml",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Home\\ClaimsDemo.cshtml",
+              "RelativeToolTip": "Authnetication\\Views\\Home\\ClaimsDemo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T01:41:43.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Authnetication\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Authnetication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAIA/wDoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:00:48.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Authnetication\\appsettings.Development.json",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\appsettings.Development.json",
+              "RelativeToolTip": "Authnetication\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T01:19:24.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Program.cs",
+              "RelativeDocumentMoniker": "Authnetication\\Program.cs",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Program.cs",
+              "RelativeToolTip": "Authnetication\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:39:46.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Authnetication.csproj",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Authnetication.csproj",
+              "RelativeDocumentMoniker": "Authnetication\\Authnetication.csproj",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Authnetication.csproj",
+              "RelativeToolTip": "Authnetication\\Authnetication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T05:36:38.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\appsettings.json",
+              "RelativeDocumentMoniker": "Authnetication\\appsettings.json",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\appsettings.json",
+              "RelativeToolTip": "Authnetication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T05:18:52.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Authnetication\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Authnetication\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T00:57:10.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Aditya\\Authnetication\\Authnetication\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Authnetication\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Aditya\\Authnetication\\Authnetication\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Authnetication\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-04T05:44:19.14Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

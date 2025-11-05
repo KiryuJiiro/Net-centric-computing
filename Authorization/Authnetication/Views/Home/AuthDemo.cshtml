@@ -1,0 +1,81 @@
+﻿@using System.Linq
+@{
+    ViewData["Title"] = "Authorization Demo";
+    var isAuthenticated = ViewBag.IsAuthenticated ?? User.Identity.IsAuthenticated;
+    var username = ViewBag.Username ?? (User.Identity.IsAuthenticated ? User.Identity.Name : "Guest");
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-12">
+            <h2 class="text-primary">@ViewData["Title"]</h2>
+            <hr />
+
+            <div class="alert alert-success">
+                <h4>@ViewBag.Message</h4>
+            </div>
+
+            <div class="card mt-4">
+                <div class="card-header bg-info text-white">
+                    <h5>User Information</h5>
+                </div>
+                <div class="card-body">
+                    <p><strong>Authenticated:</strong> @isAuthenticated</p>
+                    <p><strong>Username:</strong> @username</p>
+
+                    @if (isAuthenticated)
+                    {
+                        var roles = ViewBag.Roles as string;
+                        if (!string.IsNullOrEmpty(roles))
+                        {
+                            <p><strong>Roles:</strong> @roles</p>
+                        }
+                        else if (User.Identity.IsAuthenticated)
+                        {
+                            var userRoles = string.Join(", ", User.Claims
+                            .Where(c => c.Type == System.Security.Claims.ClaimTypes.Role)
+                            .Select(c => c.Value));
+                            if (!string.IsNullOrEmpty(userRoles))
+                            {
+                                <p><strong>Roles:</strong> @userRoles</p>
+                            }
+                        }
+
+                        var claims = ViewBag.Claims as System.Collections.Generic.List<string>;
+                        if (claims != null && claims.Any())
+                        {
+                            <p><strong>Claims:</strong></p>
+                            <ul>
+                                @foreach (var claim in claims)
+                                {
+                                    <li>@claim</li>
+                                }
+                            </ul>
+                        }
+                        else if (User.Identity.IsAuthenticated)
+                        {
+                            var userClaims = User.Claims
+                            .Where(c => c.Type != System.Security.Claims.ClaimTypes.Role)
+                            .Select(c => $"{c.Type}: {c.Value}")
+                            .ToList();
+                            if (userClaims.Any())
+                            {
+                                <p><strong>Claims:</strong></p>
+                                <ul>
+                                    @foreach (var claim in userClaims)
+                                    {
+                                        <li>@claim</li>
+                                    }
+                                </ul>
+                            }
+                        }
+                    }
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <a href="@Url.Action("Index", "Home")" class="btn btn-primary">Back to Home</a>
+            </div>
+        </div>
+    </div>
+</div>
