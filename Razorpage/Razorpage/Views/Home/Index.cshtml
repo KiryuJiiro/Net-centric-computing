@@ -1,0 +1,41 @@
+﻿@model Razorpage.Models.TestModel
+
+<p>@Model.Id</p>
+<p>@Model.Name</p>
+<p>@Model.Age</p>
+@{
+    ViewData["Title"] = "Home Page";
+    var message = "Welcome to Razor";
+    var message1 = "Welcome to Razor1";
+    ViewBag.IsLoggedIn = true;
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<p>@message</p>
+<p>@message1</p>
+
+<div>
+    <h1>@("Hello, " + ViewBag.Name)</h1>
+</div>
+
+@if(ViewBag.IsLoggedIn)
+{
+    <p>Welcome Back!</p>
+}
+else
+{
+    <p>please log in</p>
+}
+
+<ul>
+    @for(int i = 0;i<3;i++)
+    {
+        <li>Item @i</li>
+    }
+</ul>
+
+<p>Email is at support@@example.com</p>

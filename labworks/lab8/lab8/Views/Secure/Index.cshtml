@@ -1,0 +1,103 @@
+﻿@model List<string>
+
+<h2>Secure Products</h2>
+<p>This page is protected against CSRF and SQL Injection</p>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert error">
+        @ViewBag.Error
+    </div>
+}
+
+@if (ViewBag.SqlResult != null)
+{
+    <div class="alert success">
+        @ViewBag.SqlResult
+    </div>
+}
+
+<ul>
+    @foreach (var product in Model)
+    {
+        <li>@product</li>
+    }
+</ul>
+
+<form method="post" asp-action="AddProduct">
+    @Html.AntiForgeryToken()
+
+    <input type="text"
+           name="productName"
+           placeholder="Enter product name"
+           required />
+
+    <button type="submit">Add Product</button>
+</form>
+
+<p class="hint">
+    Try SQL injection like <b>' OR 1=1 --</b> and notice it is treated as normal input.
+</p>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef1f5;
+        padding: 40px;
+    }
+
+    h2 {
+        color: #222;
+    }
+
+    ul {
+        margin-top: 15px;
+    }
+
+    ul li {
+        color: #333;
+        margin-bottom: 6px;
+    }
+
+    input {
+        padding: 8px;
+        width: 260px;
+        margin-right: 10px;
+    }
+
+    button {
+        padding: 8px 16px;
+        background: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0056b3;
+    }
+
+    .alert {
+        padding: 10px;
+        margin-bottom: 15px;
+        font-weight: bold;
+    }
+
+    .error {
+        background: #ffdddd;
+        border: 1px solid red;
+        color: #a10000;
+    }
+
+    .success {
+        background: #ddffdd;
+        border: 1px solid green;
+        color: #006600;
+    }
+
+    .hint {
+        margin-top: 15px;
+        font-size: 14px;
+        color: #555;
+    }
+</style>

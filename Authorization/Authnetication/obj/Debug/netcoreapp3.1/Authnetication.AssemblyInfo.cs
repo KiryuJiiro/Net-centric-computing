@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Authnetication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eca5f0c827dbbada911295c9cb250ce2ad4b2d12")]
 [assembly: System.Reflection.AssemblyProductAttribute("Authnetication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Authnetication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

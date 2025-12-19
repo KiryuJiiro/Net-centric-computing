@@ -1,0 +1,13 @@
+﻿@{
+    ViewBag.Title = "Get Session";
+}
+<h2>Session Data</h2>
+<p><strong>Name:</strong> @ViewBag.UserName</p>
+<p><strong>Email:</strong> @ViewBag.Email</p>
+<p><strong>Address:</strong> @ViewBag.Address</p>
+<p>
+    <a href="@Url.Action("ClearSession", "Session")">
+        Clear Session
+        Data
+    </a>
+</p>

@@ -1,0 +1,55 @@
+﻿@model StudentMVCmodel.Models.IndexModel
+
+<div class="data-card">
+    <h2>User Details</h2>
+    <ul class="data-list">
+        <li><span class="data-key">ID:</span> <span class="data-value">@Model.Id</span></li>
+        <li><span class="data-key">Name:</span> <span class="data-value">@Model.Name</span></li>
+        <li><span class="data-key">Age:</span> <span class="data-value">@Model.Age</span></li>
+    </ul>
+</div>
+
+<style>
+    .data-card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        max-width: 350px;
+        margin: 20px auto;
+    }
+
+        .data-card h2 {
+            margin: 0 0 15px;
+            font-size: 1.2rem;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            text-align: left;
+        }
+
+    .data-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+        .data-list li {
+            padding: 8px 10px;
+            margin: 6px 0;
+            background: #f8f9fa;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.95rem;
+        }
+
+    .data-key {
+        font-weight: bold;
+        color: #34495e;
+    }
+
+    .data-value {
+        color: #7f8c8d;
+    }
+</style>

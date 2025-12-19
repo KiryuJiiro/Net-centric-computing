@@ -1,0 +1,7 @@
+﻿@{
+    ViewBag.Title = "Get Data";
+}
+<h2>Cookie and TempData Example</h2>
+<p><strong>Cookie User Name:</strong> @ViewBag.Username</p>
+<p><strong>TempData Message:</strong> @ViewBag.Message</p>
+<a href="@Url.Action("DeleteData", "Home")">Delete Cookie</a>

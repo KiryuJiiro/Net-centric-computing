@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = Authnetication
-build_property.ProjectDir = C:\Aditya\Authnetication\Authnetication\
+build_property.ProjectDir = C:\Aditya\Authorization\Authnetication\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false

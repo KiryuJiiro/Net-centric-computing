@@ -1,0 +1,13 @@
+C:\Aditya\TryCatch\TryCatch\bin\Debug\netcoreapp3.1\TryCatch.exe
+C:\Aditya\TryCatch\TryCatch\bin\Debug\netcoreapp3.1\TryCatch.deps.json
+C:\Aditya\TryCatch\TryCatch\bin\Debug\netcoreapp3.1\TryCatch.runtimeconfig.json
+C:\Aditya\TryCatch\TryCatch\bin\Debug\netcoreapp3.1\TryCatch.runtimeconfig.dev.json
+C:\Aditya\TryCatch\TryCatch\bin\Debug\netcoreapp3.1\TryCatch.dll
+C:\Aditya\TryCatch\TryCatch\bin\Debug\netcoreapp3.1\TryCatch.pdb
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.AssemblyInfoInputs.cache
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.AssemblyInfo.cs
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.csproj.CoreCompileInputs.cache
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.dll
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.pdb
+C:\Aditya\TryCatch\TryCatch\obj\Debug\netcoreapp3.1\TryCatch.genruntimeconfig.cache

@@ -1,0 +1,84 @@
+﻿@model FormRefgistrationAdo.Models.Customer
+
+@{
+    ViewData["Title"] = "Register Customer";
+}
+
+<div class="register-container">
+    <h2 class="form-title">Register Customer</h2>
+
+    <form asp-action="Register" method="post" class="p-4 shadow-lg rounded bg-light">
+        <div class="form-group mb-3">
+            <label asp-for="Name" class="form-label fw-bold"></label>
+            <input asp-for="Name" class="form-control border-primary" placeholder="Enter your full name" />
+            <span asp-validation-for="Name" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Email" class="form-label fw-bold"></label>
+            <input asp-for="Email" class="form-control border-primary" placeholder="Enter your email" />
+            <span asp-validation-for="Email" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Age" class="form-label fw-bold"></label>
+            <input asp-for="Age" class="form-control border-primary" placeholder="Enter your age" />
+            <span asp-validation-for="Age" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Number" class="form-label fw-bold"></label>
+            <input asp-for="Number" class="form-control border-primary" placeholder="Enter your phone number" />
+            <span asp-validation-for="Number" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Password" class="form-label fw-bold"></label>
+            <input asp-for="Password" class="form-control border-primary" placeholder="Enter your password" />
+            <span asp-validation-for="Password" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="Repassword" class="form-label fw-bold"></label>
+            <input asp-for="Repassword" class="form-control border-primary" placeholder="Confirm your password" />
+            <span asp-validation-for="Repassword" class="text-danger small"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 py-2 rounded-pill">🚀 Register</button>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    .register-container {
+        max-width: 600px;
+        margin: 50px auto;
+    }
+
+    .form-title {
+        text-align: center;
+        margin-bottom: 20px;
+        font-weight: bold;
+        color: #2c3e50;
+    }
+
+    .form-control:focus, .form-select:focus {
+        box-shadow: 0 0 8px rgba(13, 110, 253, 0.6);
+        border-color: #0d6efd;
+    }
+
+    .btn-primary {
+        background: linear-gradient(90deg, #007bff, #00c6ff);
+        border: none;
+        font-weight: bold;
+        transition: 0.3s ease-in-out;
+    }
+
+    .btn-primary:hover {
+        background: linear-gradient(90deg, #0056b3, #0099cc);
+        transform: scale(1.05);
+    }
+</style>

@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\LooselyCoupled\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\services\\alertmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\services\\alertmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\services\\newalertmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\services\\newalertmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\interfaces\\ialertmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\interfaces\\ialertmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\course\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\course\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\teacher\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\teacher\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\student\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\student\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\staff\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\staff\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\teacher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\staff\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\staff\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|c:\\aditya\\looselycoupled\\looselycoupled\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{719324A8-1808-4F38-A414-35C604421328}|LooselyCoupled\\LooselyCoupled.csproj|solutionrelative:looselycoupled\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "LooselyCoupled\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:22:04.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LooselyCoupled\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwCEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:20:44.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "LooselyCoupled\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:22:33.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "LooselyCoupled\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:21:21.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "LooselyCoupled\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:21:40.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlertMessage.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Services\\AlertMessage.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Services\\AlertMessage.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Services\\AlertMessage.cs",
+              "RelativeToolTip": "LooselyCoupled\\Services\\AlertMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:30:00.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewAlertMessage.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Services\\NewAlertMessage.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Services\\NewAlertMessage.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Services\\NewAlertMessage.cs",
+              "RelativeToolTip": "LooselyCoupled\\Services\\NewAlertMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:30:17.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAlertMessage.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Interfaces\\IAlertMessage.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Interfaces\\IAlertMessage.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Interfaces\\IAlertMessage.cs",
+              "RelativeToolTip": "LooselyCoupled\\Interfaces\\IAlertMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:28:54.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Course\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:25:10.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Course\\About.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Course\\About.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Course\\About.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Course\\About.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:26:12.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Startup.cs",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Startup.cs",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Startup.cs",
+              "RelativeToolTip": "LooselyCoupled\\Startup.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T09:32:07.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Teacher\\Index.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Teacher\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Teacher\\Index.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Teacher\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:25:33.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Student\\About.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Student\\About.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Student\\About.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Student\\About.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:27:01.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Staff\\About.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Staff\\About.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Staff\\About.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Staff\\About.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:26:46.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:26:19.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:42:14.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Teacher\\About.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Teacher\\About.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Teacher\\About.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Teacher\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:27:09.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:25:27.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Staff\\Index.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Staff\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Staff\\Index.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Staff\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:25:19.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LooselyCoupled\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\LooselyCoupled\\LooselyCoupled\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LooselyCoupled\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T09:40:00.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

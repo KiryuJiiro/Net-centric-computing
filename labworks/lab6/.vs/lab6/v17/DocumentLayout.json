@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya1\\dotnet labs\\lab6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\views\\home\\deletedata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\views\\home\\deletedata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\views\\home\\getdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\views\\home\\getdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\views\\session\\getsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\views\\session\\getsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\views\\session\\setsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\views\\session\\setsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\views\\session\\clearsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\views\\session\\clearsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|c:\\aditya1\\dotnet labs\\lab6\\lab6\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42602360-5DC8-4FDC-ACA2-571B5B1F5330}|lab6\\lab6.csproj|solutionrelative:lab6\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionController.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Controllers\\SessionController.cs",
+              "RelativeDocumentMoniker": "lab6\\Controllers\\SessionController.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Controllers\\SessionController.cs",
+              "RelativeToolTip": "lab6\\Controllers\\SessionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:39:47.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Startup.cs",
+              "RelativeDocumentMoniker": "lab6\\Startup.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Startup.cs",
+              "RelativeToolTip": "lab6\\Startup.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAswB8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:38:02.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SetSession.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Session\\SetSession.cshtml",
+              "RelativeDocumentMoniker": "lab6\\Views\\Session\\SetSession.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Session\\SetSession.cshtml",
+              "RelativeToolTip": "lab6\\Views\\Session\\SetSession.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:42:41.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "lab6\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "lab6\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:51:35.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeleteData.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Home\\DeleteData.cshtml",
+              "RelativeDocumentMoniker": "lab6\\Views\\Home\\DeleteData.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Home\\DeleteData.cshtml",
+              "RelativeToolTip": "lab6\\Views\\Home\\DeleteData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:55:13.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetData.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Home\\GetData.cshtml",
+              "RelativeDocumentMoniker": "lab6\\Views\\Home\\GetData.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Home\\GetData.cshtml",
+              "RelativeToolTip": "lab6\\Views\\Home\\GetData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:54:44.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetSession.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Session\\GetSession.cshtml",
+              "RelativeDocumentMoniker": "lab6\\Views\\Session\\GetSession.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Session\\GetSession.cshtml",
+              "RelativeToolTip": "lab6\\Views\\Session\\GetSession.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:42:55.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClearSession.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Session\\ClearSession.cshtml",
+              "RelativeDocumentMoniker": "lab6\\Views\\Session\\ClearSession.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab6\\lab6\\Views\\Session\\ClearSession.cshtml",
+              "RelativeToolTip": "lab6\\Views\\Session\\ClearSession.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:43:12.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

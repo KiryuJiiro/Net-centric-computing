@@ -1,0 +1,66 @@
+﻿@model FormRefgistrationAdo.Models.Customer
+
+<h2 class="mb-4 text-center">Edit Customer</h2>
+
+<form asp-action="Reform" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Age" class="form-label"></label>
+        <input asp-for="Age" class="form-control" />
+        <span asp-validation-for="Age" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Number" class="form-label"></label>
+        <input asp-for="Number" class="form-control" />
+        <span asp-validation-for="Number" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Password" class="form-label"></label>
+        <input asp-for="Password" class="form-control" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Repassword" class="form-label"></label>
+        <input asp-for="Repassword" class="form-control" />
+        <span asp-validation-for="Repassword" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Update</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    h2 {
+        color: #2c3e50;
+        font-weight: bold;
+    }
+
+    .btn-primary {
+        background: linear-gradient(90deg,#007bff,#00c6ff);
+        border: none;
+        font-weight: bold;
+    }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+        }
+</style>

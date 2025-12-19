@@ -9627,11 +9627,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Aditya\\Authnetication\\Authnetication\\Authnetication.csproj",
+      "projectUniqueName": "C:\\Aditya\\Authorization\\Authnetication\\Authnetication.csproj",
       "projectName": "Authnetication",
-      "projectPath": "C:\\Aditya\\Authnetication\\Authnetication\\Authnetication.csproj",
+      "projectPath": "C:\\Aditya\\Authorization\\Authnetication\\Authnetication.csproj",
       "packagesPath": "C:\\Users\\zxzer\\.nuget\\packages\\",
-      "outputPath": "C:\\Aditya\\Authnetication\\Authnetication\\obj\\",
+      "outputPath": "C:\\Aditya\\Authorization\\Authnetication\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

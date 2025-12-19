@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\StateManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE51111-DCC4-4939-AADF-95039C86D4AE}|StateManagement\\StateManagement.csproj|c:\\aditya\\statemanagement\\statemanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE51111-DCC4-4939-AADF-95039C86D4AE}|StateManagement\\StateManagement.csproj|solutionrelative:statemanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AE51111-DCC4-4939-AADF-95039C86D4AE}|StateManagement\\StateManagement.csproj|c:\\aditya\\statemanagement\\statemanagement\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AE51111-DCC4-4939-AADF-95039C86D4AE}|StateManagement\\StateManagement.csproj|solutionrelative:statemanagement\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya\\StateManagement\\StateManagement\\Startup.cs",
+              "RelativeDocumentMoniker": "StateManagement\\Startup.cs",
+              "ToolTip": "C:\\Aditya\\StateManagement\\StateManagement\\Startup.cs",
+              "RelativeToolTip": "StateManagement\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:24:40.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Aditya\\StateManagement\\StateManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StateManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Aditya\\StateManagement\\StateManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StateManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAxwEYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:08:18.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = TempDataDemo
+build_property.ProjectDir = C:\Aditya\TempDataDemo\TempDataDemo\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

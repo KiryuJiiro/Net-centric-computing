@@ -1,0 +1,13 @@
+C:\Aditya\Delegate_keyword\Delegate_keyword\bin\Debug\netcoreapp3.1\Delegate_keyword.exe
+C:\Aditya\Delegate_keyword\Delegate_keyword\bin\Debug\netcoreapp3.1\Delegate_keyword.deps.json
+C:\Aditya\Delegate_keyword\Delegate_keyword\bin\Debug\netcoreapp3.1\Delegate_keyword.runtimeconfig.json
+C:\Aditya\Delegate_keyword\Delegate_keyword\bin\Debug\netcoreapp3.1\Delegate_keyword.runtimeconfig.dev.json
+C:\Aditya\Delegate_keyword\Delegate_keyword\bin\Debug\netcoreapp3.1\Delegate_keyword.dll
+C:\Aditya\Delegate_keyword\Delegate_keyword\bin\Debug\netcoreapp3.1\Delegate_keyword.pdb
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.AssemblyInfoInputs.cache
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.AssemblyInfo.cs
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.csproj.CoreCompileInputs.cache
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.dll
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.pdb
+C:\Aditya\Delegate_keyword\Delegate_keyword\obj\Debug\netcoreapp3.1\Delegate_keyword.genruntimeconfig.cache

@@ -1,0 +1,117 @@
+﻿@model CustomerRegistrationform.Models.CustomerViewModel
+
+@{
+    ViewData["Title"] = "Register Customer";
+}
+
+<div class="register-container">
+    <h2 class="form-title">Register Customer</h2>
+
+    <form asp-action="Register" method="post" class="p-4 shadow-lg rounded bg-light">
+        <div class="form-group mb-3">
+            <label asp-for="customer.Name" class="form-label fw-bold"></label>
+            <input asp-for="customer.Name" class="form-control border-primary" placeholder="Enter your full name" />
+            <span asp-validation-for="customer.Name" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="customer.Email" class="form-label fw-bold"></label>
+            <input asp-for="customer.Email" class="form-control border-primary" placeholder="Enter your email" />
+            <span asp-validation-for="customer.Email" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="customer.Age" class="form-label fw-bold"></label>
+            <input asp-for="customer.Age" class="form-control border-primary" placeholder="Enter your age" />
+            <span asp-validation-for="customer.Age" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="customer.Number" class="form-label fw-bold"></label>
+            <input asp-for="customer.Number" class="form-control border-primary" placeholder="Enter your phone number" />
+            <span asp-validation-for="customer.Number" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="customer.Password" class="form-label fw-bold"></label>
+            <input asp-for="customer.Password" class="form-control border-primary" placeholder="Enter your password" />
+            <span asp-validation-for="customer.Password" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-3">
+            <label asp-for="customer.Repassword" class="form-label fw-bold"></label>
+            <input asp-for="customer.Repassword" class="form-control border-primary" placeholder="Confirm your password" />
+            <span asp-validation-for="customer.Repassword" class="text-danger small"></span>
+        </div>
+
+        <div class="form-group mb-4">
+            <label asp-for="customer.PaymentMethods" class="form-label fw-bold"></label>
+            <select asp-for="customer.PaymentMethods" asp-items="@(new SelectList(Model.PaymentMethod))" class="form-select border-primary"></select>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 py-2 rounded-pill">🚀 Register</button>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    .register-container {
+        max-width: 520px;
+        margin: 80px auto;
+        padding: 30px;
+        background-color: #ffffff;
+        border-radius: 8px;
+        border: 1px solid #e5e7eb;
+    }
+
+    .form-title {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #1f2933;
+    }
+
+    .form-group label {
+        color: #374151;
+        font-size: 0.95rem;
+    }
+
+    .form-control,
+    .form-select {
+        border-radius: 6px;
+        border: 1px solid #d1d5db;
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+        }
+
+    .text-danger {
+        font-size: 0.85rem;
+    }
+
+    .btn-primary {
+        background-color: #2563eb;
+        border: none;
+        font-weight: 500;
+        padding: 10px;
+        border-radius: 6px;
+    }
+
+        .btn-primary:hover {
+            background-color: #1e40af;
+        }
+
+    .shadow-lg {
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08) !important;
+    }
+
+</style>

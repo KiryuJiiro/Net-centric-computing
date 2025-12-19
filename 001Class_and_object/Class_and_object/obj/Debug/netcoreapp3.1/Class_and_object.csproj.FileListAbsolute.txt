@@ -1,0 +1,13 @@
+C:\Aditya\Class_and_object\Class_and_object\bin\Debug\netcoreapp3.1\Class_and_object.exe
+C:\Aditya\Class_and_object\Class_and_object\bin\Debug\netcoreapp3.1\Class_and_object.deps.json
+C:\Aditya\Class_and_object\Class_and_object\bin\Debug\netcoreapp3.1\Class_and_object.runtimeconfig.json
+C:\Aditya\Class_and_object\Class_and_object\bin\Debug\netcoreapp3.1\Class_and_object.runtimeconfig.dev.json
+C:\Aditya\Class_and_object\Class_and_object\bin\Debug\netcoreapp3.1\Class_and_object.dll
+C:\Aditya\Class_and_object\Class_and_object\bin\Debug\netcoreapp3.1\Class_and_object.pdb
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.AssemblyInfoInputs.cache
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.AssemblyInfo.cs
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.csproj.CoreCompileInputs.cache
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.dll
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.pdb
+C:\Aditya\Class_and_object\Class_and_object\obj\Debug\netcoreapp3.1\Class_and_object.genruntimeconfig.cache

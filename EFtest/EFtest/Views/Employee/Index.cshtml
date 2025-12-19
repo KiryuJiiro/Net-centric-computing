@@ -1,0 +1,65 @@
+﻿@model List<EFtest.Models.Employee>
+
+<h2 class="mb-4 text-center">Employees</h2>
+
+<a asp-action="Create" class="btn btn-success mb-3">Add Employee</a>
+
+<table class="table table-striped table-hover shadow-sm">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var employee in Model)
+        {
+            <tr>
+                <td>@employee.Id</td>
+                <td>@employee.Name</td>
+                <td>@employee.Address</td>
+                <td>@employee.Email</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@employee.Id" class="btn btn-info btn-sm">Details</a>
+                    <a asp-action="Edit" asp-route-id="@employee.Id" class="btn btn-warning btn-sm">Update</a>
+                    <a asp-action="Delete" asp-route-id="@employee.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<style>
+    .table-hover tbody tr:hover {
+        background-color: rgba(0,198,255,0.1);
+        transition: 0.2s;
+    }
+
+    .btn-warning {
+        background: linear-gradient(90deg,#ffc107,#ffdd57);
+        font-weight: bold;
+        border: none;
+    }
+
+        .btn-warning:hover {
+            transform: scale(1.05);
+        }
+
+    .btn-info {
+        background: linear-gradient(90deg,#17a2b8,#20c997);
+        border: none;
+    }
+
+    .btn-danger {
+        background: linear-gradient(90deg,#dc3545,#ff6b6b);
+        border: none;
+    }
+
+    .btn-success {
+        background: linear-gradient(90deg,#28a745,#5cd65c);
+        border: none;
+    }
+</style>

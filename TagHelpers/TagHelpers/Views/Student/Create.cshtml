@@ -1,0 +1,38 @@
+﻿@model MvcDemo.Models.StudentViewModel
+
+@{
+    ViewData["Title"] = "Register Student";
+}
+
+<h2>Register Student</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="Student.Name"></label>
+        <input asp-for="Student.Name" class="form-control" />
+        <span asp-validation-for="Student.Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Student.Email"></label>
+        <input asp-for="Student.Email" class="form-control" />
+        <span asp-validation-for="Student.Email" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Student.Age"></label>
+        <input asp-for="Student.Age" class="form-control" />
+        <span asp-validation-for="Student.Age" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Student.Course"></label>
+        <select asp-for="Student.Course" asp-items="@(new SelectList(Model.AvailableCourses))" class="form-control"></select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Register</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

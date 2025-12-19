@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya1\\dotnet labs\\lab5no2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\migrations\\20251218122657_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\migrations\\20251218122657_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|c:\\aditya1\\dotnet labs\\lab5no2\\lab5no2\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1048402-A701-46EA-9AB5-74953D6DC803}|lab5no2\\lab5no2.csproj|solutionrelative:lab5no2\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "lab5no2\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "lab5no2\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:56:09.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "lab5no2\\Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "lab5no2\\Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:50:01.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "lab5no2\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "lab5no2\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:00:42.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "lab5no2\\Views\\Student\\Delete.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "lab5no2\\Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:01:09.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "lab5no2\\Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "lab5no2\\Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:00:54.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "lab5no2\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "lab5no2\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T12:00:17.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Startup.cs",
+              "RelativeDocumentMoniker": "lab5no2\\Startup.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Startup.cs",
+              "RelativeToolTip": "lab5no2\\Startup.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:54:44.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\appsettings.json",
+              "RelativeDocumentMoniker": "lab5no2\\appsettings.json",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\appsettings.json",
+              "RelativeToolTip": "lab5no2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-18T11:50:29.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251218122657_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Migrations\\20251218122657_InitialCreate.cs",
+              "RelativeDocumentMoniker": "lab5no2\\Migrations\\20251218122657_InitialCreate.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Migrations\\20251218122657_InitialCreate.cs",
+              "RelativeToolTip": "lab5no2\\Migrations\\20251218122657_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T12:26:58.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "lab5no2\\Models\\StudentModel.cs",
+              "ToolTip": "C:\\Aditya1\\dotnet labs\\lab5no2\\lab5no2\\Models\\StudentModel.cs",
+              "RelativeToolTip": "lab5no2\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:47:15.34Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

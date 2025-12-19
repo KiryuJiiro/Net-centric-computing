@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\chapter4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D65593A-3022-48BE-BADA-1774969B8AAA}|chapter4\\chapter4.csproj|c:\\aditya\\chapter4\\chapter4\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D65593A-3022-48BE-BADA-1774969B8AAA}|chapter4\\chapter4.csproj|solutionrelative:chapter4\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D65593A-3022-48BE-BADA-1774969B8AAA}|chapter4\\chapter4.csproj|c:\\aditya\\chapter4\\chapter4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D65593A-3022-48BE-BADA-1774969B8AAA}|chapter4\\chapter4.csproj|solutionrelative:chapter4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\chapter4\\chapter4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "chapter4\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Aditya\\chapter4\\chapter4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "chapter4\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T04:01:39.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\chapter4\\chapter4\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "chapter4\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Aditya\\chapter4\\chapter4\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "chapter4\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T04:01:24.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

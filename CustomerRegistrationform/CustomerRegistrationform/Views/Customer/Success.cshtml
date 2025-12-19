@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Success";
+}
+
+<div class="success-container text-center">
+    <div class="success-card p-5 rounded shadow-lg">
+        <h2 class="success-title mb-3">🎉 Registration Successful!</h2>
+        <p class="success-message">@ViewBag.Message</p>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-primary mt-4 px-4 py-2 rounded-pill">🏠 Back to Home</a>
+    </div>
+</div>
+
+<style>
+    .success-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 60vh;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .success-card {
+        background: linear-gradient(135deg, #d4edda, #c3e6cb);
+        border: 2px solid #28a745;
+        color: #155724;
+        max-width: 500px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .success-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+    .success-title {
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    .success-message {
+        font-size: 1.1rem;
+    }
+
+    .btn-primary {
+        background: linear-gradient(90deg, #007bff, #00c6ff);
+        border: none;
+        font-weight: bold;
+        transition: 0.3s ease-in-out;
+    }
+
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #0056b3, #0099cc);
+            transform: scale(1.05);
+        }
+</style>

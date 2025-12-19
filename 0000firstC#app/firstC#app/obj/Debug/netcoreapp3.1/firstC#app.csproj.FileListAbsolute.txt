@@ -1,0 +1,13 @@
+C:\Aditya\firstC#app\firstC#app\bin\Debug\netcoreapp3.1\firstC#app.exe
+C:\Aditya\firstC#app\firstC#app\bin\Debug\netcoreapp3.1\firstC#app.deps.json
+C:\Aditya\firstC#app\firstC#app\bin\Debug\netcoreapp3.1\firstC#app.runtimeconfig.json
+C:\Aditya\firstC#app\firstC#app\bin\Debug\netcoreapp3.1\firstC#app.runtimeconfig.dev.json
+C:\Aditya\firstC#app\firstC#app\bin\Debug\netcoreapp3.1\firstC#app.dll
+C:\Aditya\firstC#app\firstC#app\bin\Debug\netcoreapp3.1\firstC#app.pdb
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.AssemblyInfoInputs.cache
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.AssemblyInfo.cs
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.csproj.CoreCompileInputs.cache
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.dll
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.pdb
+C:\Aditya\firstC#app\firstC#app\obj\Debug\netcoreapp3.1\firstC#app.genruntimeconfig.cache

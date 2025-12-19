@@ -1,0 +1,13 @@
+C:\Aditya\strings\strings\bin\Debug\netcoreapp3.1\strings.exe
+C:\Aditya\strings\strings\bin\Debug\netcoreapp3.1\strings.deps.json
+C:\Aditya\strings\strings\bin\Debug\netcoreapp3.1\strings.runtimeconfig.json
+C:\Aditya\strings\strings\bin\Debug\netcoreapp3.1\strings.runtimeconfig.dev.json
+C:\Aditya\strings\strings\bin\Debug\netcoreapp3.1\strings.dll
+C:\Aditya\strings\strings\bin\Debug\netcoreapp3.1\strings.pdb
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.AssemblyInfoInputs.cache
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.AssemblyInfo.cs
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.csproj.CoreCompileInputs.cache
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.dll
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.pdb
+C:\Aditya\strings\strings\obj\Debug\netcoreapp3.1\strings.genruntimeconfig.cache

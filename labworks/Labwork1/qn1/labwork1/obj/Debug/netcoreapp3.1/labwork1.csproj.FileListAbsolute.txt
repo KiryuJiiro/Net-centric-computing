@@ -1,0 +1,13 @@
+C:\Aditya\labwork1\labwork1\bin\Debug\netcoreapp3.1\labwork1.exe
+C:\Aditya\labwork1\labwork1\bin\Debug\netcoreapp3.1\labwork1.deps.json
+C:\Aditya\labwork1\labwork1\bin\Debug\netcoreapp3.1\labwork1.runtimeconfig.json
+C:\Aditya\labwork1\labwork1\bin\Debug\netcoreapp3.1\labwork1.runtimeconfig.dev.json
+C:\Aditya\labwork1\labwork1\bin\Debug\netcoreapp3.1\labwork1.dll
+C:\Aditya\labwork1\labwork1\bin\Debug\netcoreapp3.1\labwork1.pdb
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.AssemblyInfoInputs.cache
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.AssemblyInfo.cs
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.csproj.CoreCompileInputs.cache
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.dll
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.pdb
+C:\Aditya\labwork1\labwork1\obj\Debug\netcoreapp3.1\labwork1.genruntimeconfig.cache

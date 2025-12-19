@@ -1,0 +1,121 @@
+﻿<style>
+    /* Form Container */
+    .form-container {
+        max-width: 400px;
+        margin: 50px auto;
+        padding: 30px 40px;
+        background: #ffffff;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+        /* Heading */
+        .form-container h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+            font-size: 1.8em;
+        }
+
+        /* Labels */
+        .form-container label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Inputs */
+        .form-container input[type="text"],
+        .form-container input[type="email"],
+        .form-container input[type="password"] {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1em;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .form-container input:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0,123,255,0.3);
+            outline: none;
+        }
+
+        /* Button */
+        .form-container button {
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+            .form-container button:hover {
+                background: #0056b3;
+                transform: translateY(-2px);
+            }
+
+        /* Success message */
+        .form-container p {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+    /* Error messages from jQuery validation */
+    label.error {
+        color: #e74c3c;
+        font-size: 0.9em;
+        margin-top: -15px;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+</style>
+<div class="form-container">
+    <h3>Registration Form</h3>
+
+    <form id="registerForm" method="post" action="/User/Register">
+
+        <label>Full Name:</label>
+        <input type="text" id="name" name="Name" placeholder="Enter Full Name" />
+
+        <label>Email:</label>
+        <input type="email" id="email" name="Email" placeholder="Enter Email" />
+
+        <label>Password:</label>
+        <input type="password" id="password" name="Password" placeholder="Enter Password" />
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p style="color:green; font-weight:bold;">@ViewBag.Msg</p>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+
+
+<script>
+    $(document).ready(function () {
+        $("#registerForm").validate({
+            rules: {
+                Name: { required: true },
+                Email: { required: true, email: true },
+                Password: { required: true, minlength: 6 }
+            },
+            messages: {
+                Name: " Full Name is required",
+                Email: " Enter valid email address",
+                Password: " Minimum 6 characters"
+            }
+        });
+    });
+</script>

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|c:\\aditya\\webapplication1\\webapplication1\\views\\zero\\myfirstaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\zero\\myfirstaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|c:\\aditya\\webapplication1\\webapplication1\\views\\zero\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\zero\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|c:\\aditya\\webapplication1\\webapplication1\\controllers\\zerocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\zerocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|c:\\aditya\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96086D19-A2AB-4CAA-A601-34F5D1A2A39A}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyFirstAction.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\WebApplication1\\WebApplication1\\Views\\Zero\\MyFirstAction.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Zero\\MyFirstAction.cshtml",
+              "ToolTip": "C:\\Aditya\\WebApplication1\\WebApplication1\\Views\\Zero\\MyFirstAction.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\Zero\\MyFirstAction.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T04:19:52.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\WebApplication1\\WebApplication1\\Views\\Zero\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\Zero\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\WebApplication1\\WebApplication1\\Views\\Zero\\Index.cshtml*",
+              "RelativeToolTip": "WebApplication1\\Views\\Zero\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T04:19:31.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ZeroController.cs",
+              "DocumentMoniker": "C:\\Aditya\\WebApplication1\\WebApplication1\\Controllers\\ZeroController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ZeroController.cs",
+              "ToolTip": "C:\\Aditya\\WebApplication1\\WebApplication1\\Controllers\\ZeroController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ZeroController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:16:31.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aditya\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Aditya\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:32:05.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

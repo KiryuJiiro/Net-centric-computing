@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\EFwAdo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\services\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\interfaces\\idbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\interfaces\\idbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\migrations\\20250903093501_migratio1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\migrations\\20250903093501_migratio1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|c:\\aditya\\efwado\\efwado\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F173FCC4-B964-4387-81F2-9B2B9751CEA9}|EFwAdo\\EFwAdo.csproj|solutionrelative:efwado\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EFwAdo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:47:58.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Models\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Models\\EmployeeModel.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Models\\EmployeeModel.cs",
+              "RelativeToolTip": "EFwAdo\\Models\\EmployeeModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:44:05.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EFwAdo\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "EFwAdo\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T08:45:10.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EFwAdo\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "EFwAdo\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T08:45:46.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbService.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Services\\DbService.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Services\\DbService.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Services\\DbService.cs",
+              "RelativeToolTip": "EFwAdo\\Services\\DbService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:43:51.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EFwAdo\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:44:23.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDbService.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Interfaces\\IDbService.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Interfaces\\IDbService.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Interfaces\\IDbService.cs",
+              "RelativeToolTip": "EFwAdo\\Interfaces\\IDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:43:08.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EFwAdo\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:42:49.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EFwAdo\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EFwAdo\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T08:44:50.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "EFwAdo\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "EFwAdo\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T08:45:22.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Startup.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Startup.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Startup.cs",
+              "RelativeToolTip": "EFwAdo\\Startup.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:48:16.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "EFwAdo\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "EFwAdo\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T08:45:01.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250903093501_migratio1.cs",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\Migrations\\20250903093501_migratio1.cs",
+              "RelativeDocumentMoniker": "EFwAdo\\Migrations\\20250903093501_migratio1.cs",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\Migrations\\20250903093501_migratio1.cs",
+              "RelativeToolTip": "EFwAdo\\Migrations\\20250903093501_migratio1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:35:02.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Aditya\\EFwAdo\\EFwAdo\\appsettings.json",
+              "RelativeDocumentMoniker": "EFwAdo\\appsettings.json",
+              "ToolTip": "C:\\Aditya\\EFwAdo\\EFwAdo\\appsettings.json",
+              "RelativeToolTip": "EFwAdo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T08:46:03.809Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+C:\Aditya\indexer\indexer\bin\Debug\netcoreapp3.1\indexer.exe
+C:\Aditya\indexer\indexer\bin\Debug\netcoreapp3.1\indexer.deps.json
+C:\Aditya\indexer\indexer\bin\Debug\netcoreapp3.1\indexer.runtimeconfig.json
+C:\Aditya\indexer\indexer\bin\Debug\netcoreapp3.1\indexer.runtimeconfig.dev.json
+C:\Aditya\indexer\indexer\bin\Debug\netcoreapp3.1\indexer.dll
+C:\Aditya\indexer\indexer\bin\Debug\netcoreapp3.1\indexer.pdb
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.AssemblyInfoInputs.cache
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.AssemblyInfo.cs
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.csproj.CoreCompileInputs.cache
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.dll
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.pdb
+C:\Aditya\indexer\indexer\obj\Debug\netcoreapp3.1\indexer.genruntimeconfig.cache

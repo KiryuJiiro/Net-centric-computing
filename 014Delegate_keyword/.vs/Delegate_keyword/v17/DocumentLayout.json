@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\Delegate_keyword\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2605D87-8F45-4D23-B780-CF41728994F7}|Delegate_keyword\\Delegate_keyword.csproj|c:\\aditya\\delegate_keyword\\delegate_keyword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2605D87-8F45-4D23-B780-CF41728994F7}|Delegate_keyword\\Delegate_keyword.csproj|solutionrelative:delegate_keyword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aditya\\Delegate_keyword\\Delegate_keyword\\Program.cs",
+              "RelativeDocumentMoniker": "Delegate_keyword\\Program.cs",
+              "ToolTip": "C:\\Aditya\\Delegate_keyword\\Delegate_keyword\\Program.cs",
+              "RelativeToolTip": "Delegate_keyword\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA+wAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T01:55:40.901Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

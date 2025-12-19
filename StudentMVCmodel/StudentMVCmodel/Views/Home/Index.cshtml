@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Home - New Summit College";
+}
+
+<div class="home-welcome">
+    <h1>Welcome to New Summit College</h1>
+</div>
+
+<div class="button-container">
+    <form asp-action="RickRoll" method="post">
+        <button type="submit" class="fancy-button">Click here :)</button>
+    </form>
+</div>
+
+<style>
+    .home-welcome {
+        text-align: center;
+        margin-top: 100px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #2c3e50;
+    }
+
+        .home-welcome h1 {
+            font-size: 2.5rem;
+        }
+
+    .button-container {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .fancy-button {
+        background: #3498db;
+        color: #fff;
+        font-size: 1.2rem;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+        .fancy-button:hover {
+            background: #2980b9;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .fancy-button:active {
+            transform: translateY(1px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+</style>

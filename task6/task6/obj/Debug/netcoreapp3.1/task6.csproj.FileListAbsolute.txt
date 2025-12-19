@@ -1,0 +1,13 @@
+C:\Aditya\task6\task6\bin\Debug\netcoreapp3.1\task6.exe
+C:\Aditya\task6\task6\bin\Debug\netcoreapp3.1\task6.deps.json
+C:\Aditya\task6\task6\bin\Debug\netcoreapp3.1\task6.runtimeconfig.json
+C:\Aditya\task6\task6\bin\Debug\netcoreapp3.1\task6.runtimeconfig.dev.json
+C:\Aditya\task6\task6\bin\Debug\netcoreapp3.1\task6.dll
+C:\Aditya\task6\task6\bin\Debug\netcoreapp3.1\task6.pdb
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.AssemblyInfoInputs.cache
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.AssemblyInfo.cs
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.csproj.CoreCompileInputs.cache
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.dll
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.pdb
+C:\Aditya\task6\task6\obj\Debug\netcoreapp3.1\task6.genruntimeconfig.cache

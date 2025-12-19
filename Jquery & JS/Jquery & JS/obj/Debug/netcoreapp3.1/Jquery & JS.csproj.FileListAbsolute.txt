@@ -1,0 +1,40 @@
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.exe
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.deps.json
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.runtimeconfig.json
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.runtimeconfig.dev.json
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.dll
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.pdb
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.Views.dll
+C:\Aditya\Jquery & JS\Jquery & JS\bin\Debug\netcoreapp3.1\Jquery & JS.Views.pdb
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.AssemblyInfoInputs.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.AssemblyInfo.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.csproj.CoreCompileInputs.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.MvcApplicationPartsAssemblyInfo.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.RazorAssemblyInfo.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.RazorAssemblyInfo.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.TagHelpers.input.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.TagHelpers.output.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.RazorCoreGenerate.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\Home\Index.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\Home\Privacy.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Error.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_ValidationScriptsPartial.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\_ViewImports.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Razor\Views\_ViewStart.cshtml.g.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.RazorTargetAssemblyInfo.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.RazorTargetAssemblyInfo.cs
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.Views.pdb
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\staticwebassets\Jquery & JS.StaticWebAssets.Manifest.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\staticwebassets\Jquery & JS.StaticWebAssets.Pack.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.Jquery & JS.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.build.Jquery & JS.props
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.buildMultiTargeting.Jquery & JS.props
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.buildTransitive.Jquery & JS.props
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.dll
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.pdb
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery & JS.genruntimeconfig.cache
+C:\Aditya\Jquery & JS\Jquery & JS\obj\Debug\netcoreapp3.1\Jquery &.53270B0A.Up2Date

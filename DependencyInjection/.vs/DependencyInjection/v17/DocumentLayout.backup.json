@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\DependencyInjection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\interfaces\\ismsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\interfaces\\ismsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\interfaces\\ihelpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\interfaces\\ihelpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\services\\helpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\helpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|c:\\aditya\\dependencyinjection\\dependencyinjection\\services\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F00F59-A7FC-42E3-9C7A-08B39BAD9BC5}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Program.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Program.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Program.cs",
+              "RelativeToolTip": "DependencyInjection\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T12:38:47.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DependencyInjection\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T01:21:57.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Startup.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Startup.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Startup.cs",
+              "RelativeToolTip": "DependencyInjection\\Startup.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:50:46.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DependencyInjection\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DependencyInjection\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T01:28:42.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "DependencyInjection\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:37:54.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Services\\EmailService.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:42:10.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISMSService.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Interfaces\\ISMSService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Interfaces\\ISMSService.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Interfaces\\ISMSService.cs",
+              "RelativeToolTip": "DependencyInjection\\Interfaces\\ISMSService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:38:16.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IHelpService.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Interfaces\\IHelpService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Interfaces\\IHelpService.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Interfaces\\IHelpService.cs",
+              "RelativeToolTip": "DependencyInjection\\Interfaces\\IHelpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T03:32:43.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HelpService.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Services\\HelpService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\HelpService.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Services\\HelpService.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\HelpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T03:33:47.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SMSService.cs",
+              "DocumentMoniker": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Services\\SMSService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\SMSService.cs",
+              "ToolTip": "C:\\Aditya\\DependencyInjection\\DependencyInjection\\Services\\SMSService.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\SMSService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T08:42:25.403Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

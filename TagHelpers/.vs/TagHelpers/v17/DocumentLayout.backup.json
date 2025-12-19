@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\TagHelpers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\viewmodels\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\views\\student\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\views\\student\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|c:\\aditya\\taghelpers\\taghelpers\\taghelpers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FBBCBFBA-F40D-4FBF-BBB3-8213E58EE94B}|TagHelpers\\TagHelpers.csproj|solutionrelative:taghelpers\\taghelpers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TagHelpers\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TagHelpers\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T03:27:38.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\Views\\Student\\Success.cshtml",
+              "RelativeDocumentMoniker": "TagHelpers\\Views\\Student\\Success.cshtml",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\Views\\Student\\Success.cshtml",
+              "RelativeToolTip": "TagHelpers\\Views\\Student\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T03:24:39.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "TagHelpers\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "TagHelpers\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T03:24:22.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\ViewModels\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\ViewModels\\StudentViewModel.cs",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\ViewModels\\StudentViewModel.cs",
+              "RelativeToolTip": "TagHelpers\\ViewModels\\StudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:22:09.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "TagHelpers\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:13:34.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\Models\\Student.cs",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\Models\\Student.cs",
+              "RelativeToolTip": "TagHelpers\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:14:29.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Microsoft.NET.EolTargetFrameworks.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "RelativeDocumentMoniker": "..\\..\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "RelativeToolTip": "..\\..\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-21T03:26:27.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TagHelpers.csproj",
+              "DocumentMoniker": "C:\\Aditya\\TagHelpers\\TagHelpers\\TagHelpers.csproj",
+              "RelativeDocumentMoniker": "TagHelpers\\TagHelpers.csproj",
+              "ToolTip": "C:\\Aditya\\TagHelpers\\TagHelpers\\TagHelpers.csproj",
+              "RelativeToolTip": "TagHelpers\\TagHelpers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T03:21:35.844Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

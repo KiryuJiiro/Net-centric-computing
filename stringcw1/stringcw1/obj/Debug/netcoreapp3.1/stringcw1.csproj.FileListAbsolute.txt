@@ -1,0 +1,13 @@
+C:\Aditya\stringcw1\stringcw1\bin\Debug\netcoreapp3.1\stringcw1.exe
+C:\Aditya\stringcw1\stringcw1\bin\Debug\netcoreapp3.1\stringcw1.deps.json
+C:\Aditya\stringcw1\stringcw1\bin\Debug\netcoreapp3.1\stringcw1.runtimeconfig.json
+C:\Aditya\stringcw1\stringcw1\bin\Debug\netcoreapp3.1\stringcw1.runtimeconfig.dev.json
+C:\Aditya\stringcw1\stringcw1\bin\Debug\netcoreapp3.1\stringcw1.dll
+C:\Aditya\stringcw1\stringcw1\bin\Debug\netcoreapp3.1\stringcw1.pdb
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.AssemblyInfoInputs.cache
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.AssemblyInfo.cs
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.csproj.CoreCompileInputs.cache
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.dll
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.pdb
+C:\Aditya\stringcw1\stringcw1\obj\Debug\netcoreapp3.1\stringcw1.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+C:\Aditya\task2\task2\bin\Debug\netcoreapp3.1\task2.exe
+C:\Aditya\task2\task2\bin\Debug\netcoreapp3.1\task2.deps.json
+C:\Aditya\task2\task2\bin\Debug\netcoreapp3.1\task2.runtimeconfig.json
+C:\Aditya\task2\task2\bin\Debug\netcoreapp3.1\task2.runtimeconfig.dev.json
+C:\Aditya\task2\task2\bin\Debug\netcoreapp3.1\task2.dll
+C:\Aditya\task2\task2\bin\Debug\netcoreapp3.1\task2.pdb
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.AssemblyInfoInputs.cache
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.AssemblyInfo.cs
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.csproj.CoreCompileInputs.cache
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.dll
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.pdb
+C:\Aditya\task2\task2\obj\Debug\netcoreapp3.1\task2.genruntimeconfig.cache

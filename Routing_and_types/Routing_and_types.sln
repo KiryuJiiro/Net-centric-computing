@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Routing_and_types", "Routing_and_types\Routing_and_types.csproj", "{468BC307-CF19-45B4-BB64-58A383C00879}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiTest1", "ApiTest1\ApiTest1.csproj", "{12B5DB1B-AEAA-4E25-80FE-E4993E1658C0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{468BC307-CF19-45B4-BB64-58A383C00879}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{468BC307-CF19-45B4-BB64-58A383C00879}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{468BC307-CF19-45B4-BB64-58A383C00879}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{468BC307-CF19-45B4-BB64-58A383C00879}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12B5DB1B-AEAA-4E25-80FE-E4993E1658C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12B5DB1B-AEAA-4E25-80FE-E4993E1658C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12B5DB1B-AEAA-4E25-80FE-E4993E1658C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12B5DB1B-AEAA-4E25-80FE-E4993E1658C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B40D4E4E-4D1B-4CE6-9EA0-8575E7A05428}
+	EndGlobalSection
+EndGlobal

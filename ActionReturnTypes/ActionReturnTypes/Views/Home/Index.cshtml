@@ -1,0 +1,39 @@
+﻿@{
+    ViewData["Title"] = "Action Results Demo";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>This is the default view rendered by <code>return View()</code>.</p>
+
+<hr />
+
+<div>
+    <form asp-action="Google" method="post">
+        <button type="submit">Go to Google</button>
+    </form>
+
+    <button id="jsonBtn">Get Player JSON</button>
+    <pre id="jsonResult"></pre>
+
+    <form asp-action="DownloadDoc" method="post">
+        <button type="submit">Download DOC File</button>
+    </form>
+
+    <form asp-action="Nothing" method="post">
+        <button type="submit">Return Empty</button>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById("jsonBtn").addEventListener("click", () =>{ 
+            fetch('/Home/GetPlayer')
+                .then(res => res.json())
+                .then(data => {
+                    document.getElementById("jsonResult").innerText =
+                        JSON.stringify(data, null, 2);
+                });
+        });
+    </script>
+}

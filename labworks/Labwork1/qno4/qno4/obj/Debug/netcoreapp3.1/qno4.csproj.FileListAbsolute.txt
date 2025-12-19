@@ -1,0 +1,13 @@
+C:\Aditya\Labwork1\qno4\qno4\bin\Debug\netcoreapp3.1\qno4.exe
+C:\Aditya\Labwork1\qno4\qno4\bin\Debug\netcoreapp3.1\qno4.deps.json
+C:\Aditya\Labwork1\qno4\qno4\bin\Debug\netcoreapp3.1\qno4.runtimeconfig.json
+C:\Aditya\Labwork1\qno4\qno4\bin\Debug\netcoreapp3.1\qno4.runtimeconfig.dev.json
+C:\Aditya\Labwork1\qno4\qno4\bin\Debug\netcoreapp3.1\qno4.dll
+C:\Aditya\Labwork1\qno4\qno4\bin\Debug\netcoreapp3.1\qno4.pdb
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.AssemblyInfoInputs.cache
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.AssemblyInfo.cs
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.csproj.CoreCompileInputs.cache
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.dll
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.pdb
+C:\Aditya\Labwork1\qno4\qno4\obj\Debug\netcoreapp3.1\qno4.genruntimeconfig.cache

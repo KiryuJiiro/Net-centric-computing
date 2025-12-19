@@ -6,6 +6,6 @@
     "\\Authnetication\\Views",
     "\\Authnetication\\Views\\Shared"
   ],
-  "SelectedNode": "\\Authnetication.sln",
+  "SelectedNode": "\\Authnetication\\Controllers\\HomeController.cs",
   "PreviewInSolutionExplorer": false
 }

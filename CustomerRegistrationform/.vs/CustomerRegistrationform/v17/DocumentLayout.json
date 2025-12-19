@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aditya\\CustomerRegistrationform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|c:\\aditya\\customerregistrationform\\customerregistrationform\\views\\customer\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|solutionrelative:customerregistrationform\\views\\customer\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|c:\\aditya\\customerregistrationform\\customerregistrationform\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|solutionrelative:customerregistrationform\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|c:\\aditya\\customerregistrationform\\customerregistrationform\\models\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|solutionrelative:customerregistrationform\\models\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|c:\\aditya\\customerregistrationform\\customerregistrationform\\views\\customer\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|solutionrelative:customerregistrationform\\views\\customer\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|c:\\aditya\\customerregistrationform\\customerregistrationform\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{64DAE48B-55A6-4BAC-9D35-D9ADFAD3B8F5}|CustomerRegistrationform\\CustomerRegistrationform.csproj|solutionrelative:customerregistrationform\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerModel.cs",
+              "DocumentMoniker": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Models\\CustomerModel.cs",
+              "RelativeDocumentMoniker": "CustomerRegistrationform\\Models\\CustomerModel.cs",
+              "ToolTip": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Models\\CustomerModel.cs",
+              "RelativeToolTip": "CustomerRegistrationform\\Models\\CustomerModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T10:57:30.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CustomerRegistrationform\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CustomerRegistrationform\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:42:58.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "CustomerRegistrationform\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "CustomerRegistrationform\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:06:18.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Views\\Customer\\Register.cshtml",
+              "RelativeDocumentMoniker": "CustomerRegistrationform\\Views\\Customer\\Register.cshtml",
+              "ToolTip": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Views\\Customer\\Register.cshtml",
+              "RelativeToolTip": "CustomerRegistrationform\\Views\\Customer\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:34:00.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Views\\Customer\\Success.cshtml",
+              "RelativeDocumentMoniker": "CustomerRegistrationform\\Views\\Customer\\Success.cshtml",
+              "ToolTip": "C:\\Aditya\\CustomerRegistrationform\\CustomerRegistrationform\\Views\\Customer\\Success.cshtml",
+              "RelativeToolTip": "CustomerRegistrationform\\Views\\Customer\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T13:34:19.459Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

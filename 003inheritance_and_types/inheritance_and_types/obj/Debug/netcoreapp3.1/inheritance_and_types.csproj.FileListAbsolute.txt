@@ -1,0 +1,13 @@
+C:\Aditya\inheritance_and_types\inheritance_and_types\bin\Debug\netcoreapp3.1\inheritance_and_types.exe
+C:\Aditya\inheritance_and_types\inheritance_and_types\bin\Debug\netcoreapp3.1\inheritance_and_types.deps.json
+C:\Aditya\inheritance_and_types\inheritance_and_types\bin\Debug\netcoreapp3.1\inheritance_and_types.runtimeconfig.json
+C:\Aditya\inheritance_and_types\inheritance_and_types\bin\Debug\netcoreapp3.1\inheritance_and_types.runtimeconfig.dev.json
+C:\Aditya\inheritance_and_types\inheritance_and_types\bin\Debug\netcoreapp3.1\inheritance_and_types.dll
+C:\Aditya\inheritance_and_types\inheritance_and_types\bin\Debug\netcoreapp3.1\inheritance_and_types.pdb
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.AssemblyInfoInputs.cache
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.AssemblyInfo.cs
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.csproj.CoreCompileInputs.cache
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.dll
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.pdb
+C:\Aditya\inheritance_and_types\inheritance_and_types\obj\Debug\netcoreapp3.1\inheritance_and_types.genruntimeconfig.cache

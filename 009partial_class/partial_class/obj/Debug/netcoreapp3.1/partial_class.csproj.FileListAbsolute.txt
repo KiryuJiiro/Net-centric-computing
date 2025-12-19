@@ -1,0 +1,13 @@
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.AssemblyInfoInputs.cache
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.AssemblyInfo.cs
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.csproj.CoreCompileInputs.cache
+C:\Aditya\partial_class\partial_class\bin\Debug\netcoreapp3.1\partial_class.exe
+C:\Aditya\partial_class\partial_class\bin\Debug\netcoreapp3.1\partial_class.deps.json
+C:\Aditya\partial_class\partial_class\bin\Debug\netcoreapp3.1\partial_class.runtimeconfig.json
+C:\Aditya\partial_class\partial_class\bin\Debug\netcoreapp3.1\partial_class.runtimeconfig.dev.json
+C:\Aditya\partial_class\partial_class\bin\Debug\netcoreapp3.1\partial_class.dll
+C:\Aditya\partial_class\partial_class\bin\Debug\netcoreapp3.1\partial_class.pdb
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.dll
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.pdb
+C:\Aditya\partial_class\partial_class\obj\Debug\netcoreapp3.1\partial_class.genruntimeconfig.cache

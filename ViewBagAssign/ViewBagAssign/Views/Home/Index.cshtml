@@ -1,0 +1,67 @@
+﻿@{
+    ViewData["Title"] = "Quick Intro Paragraph";
+}
+
+<style>
+    :root {
+        --bg: #1a1a1a;
+        --card: #222222;
+        --text: #d4d4d4;
+        --muted: #888888;
+        --accent: #5a3bb5;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    .wrap {
+        max-width: 720px;
+        margin: 2rem auto;
+        background: var(--card);
+        border: 1px solid #333;
+        border-radius: 18px;
+        box-shadow: 0 12px 36px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+        padding: 26px 26px;
+    }
+
+    h1 {
+        margin: 0 0 10px;
+        font-size: 1.3rem;
+        letter-spacing: .3px;
+        color: var(--accent);
+    }
+
+    p {
+        margin: 0;
+        line-height: 1.7;
+        font-size: 1.05rem;
+        color: var(--text);
+    }
+
+    .placeholder {
+        color: var(--muted);
+        border-bottom: 1px dashed rgba(136,136,136,.5);
+    }
+
+    .tag {
+        display: inline-block;
+        font-size: .8rem;
+        background: rgba(90,59,181,.15);
+        color: var(--text);
+        border: 1px solid rgba(90,59,181,.4);
+        padding: 2px 8px;
+        border-radius: 999px;
+        margin-left: 6px;
+        vertical-align: middle;
+    }
+</style>
+
+<main class="wrap">
+    <h1>Quick Intro</h1>
+    <p>
+        Hi, I'm <span class="placeholder">@ViewBag.Name</span>, a <span class="placeholder">@ViewBag.Age</span>-year-old who sweats on
+        <span class="placeholder">@ViewBag.Game</span>. My roll no. is <span class="placeholder">@ViewBag.Roll_no</span>, and I'm currently rocking a grade of
+        <span class="placeholder">@ViewBag.Grade</span> semester in bachelors.
+    </p>
+</main>

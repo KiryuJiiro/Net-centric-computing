@@ -1,0 +1,13 @@
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.AssemblyInfoInputs.cache
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.AssemblyInfo.cs
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.csproj.CoreCompileInputs.cache
+C:\Aditya\encapsulation\encapsulation\bin\Debug\netcoreapp3.1\encapsulation.exe
+C:\Aditya\encapsulation\encapsulation\bin\Debug\netcoreapp3.1\encapsulation.deps.json
+C:\Aditya\encapsulation\encapsulation\bin\Debug\netcoreapp3.1\encapsulation.runtimeconfig.json
+C:\Aditya\encapsulation\encapsulation\bin\Debug\netcoreapp3.1\encapsulation.runtimeconfig.dev.json
+C:\Aditya\encapsulation\encapsulation\bin\Debug\netcoreapp3.1\encapsulation.dll
+C:\Aditya\encapsulation\encapsulation\bin\Debug\netcoreapp3.1\encapsulation.pdb
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.dll
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.pdb
+C:\Aditya\encapsulation\encapsulation\obj\Debug\netcoreapp3.1\encapsulation.genruntimeconfig.cache
